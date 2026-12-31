@@ -33,7 +33,7 @@ In this question we will compile a simple C programme (sumN.c), that adds linear
 
 Using the MinorCPU model the programme executed in 135551500 simTicks or 0.000136 simSeconds and with a hostInstRate of 184064 inst/s.
 
-Using the TimingSimpleCPU model the programme executed in 184063000 simTicks or 0.000184 simSeconds and with a hostInstRate of 733602 inst/s.
+Using the TimingSimpleCPU model the programme executed in 184875000 simTicks or 0.000185 simSeconds and with a hostInstRate of 563230 inst/s.
 #### Question 1.3.b
 Result explanation.
 #### Question 1.3.c
@@ -41,7 +41,7 @@ In this question we simulated the 2 CPU models using clock frequency = 2.5GHz an
 
 Using the MinorCPU model the programme executed in 146731600 simTicks or 0.000147 simSeconds(0.147ms) and with a hostInstRate of 240191  inst/s.
 
-Using the TimingSimpleCPU model the programme executed in 85626000 simTicks or 0.000186 simSeconds(0.186ms) and with a hostInstRate of 594602 inst/s.
+Using the TimingSimpleCPU model the programme executed in 185618000 simTicks or 0.000186 simSeconds(0.186ms) and with a hostInstRate of 654368 inst/s.
 ### Section Four
 #### Question 1.4.a
 I implemented my own configuration pyhton script(My_se.py) implementing an ARM architecture with the MinorCPU model, private L1, L2 caches
