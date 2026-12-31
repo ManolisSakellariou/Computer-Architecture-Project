@@ -44,9 +44,17 @@ Using the MinorCPU model the programme executed in 146731600 simTicks or 0.00014
 Using the TimingSimpleCPU model the programme executed in 85626000 simTicks or 0.000186 simSeconds(0.186ms) and with a hostInstRate of 594602 inst/s.
 ### Section Four
 #### Question 1.4.a
-We implemented our own python file
+I implemented my own configuration pyhton script(My_se.py) implementing an ARM architecture with the MinorCPU model, private L1, L2 caches
+and a DDR3_1600 for main memory. The script, also uses a local Binary Resource.
 #### Question 1.4.b
-We run the two sumN.c file on 2 python. freq=2.8GHZ memszie=1GiB, l1=16, l256
+In this question sumN.c file was run on two configuraiotn scripts My_se.py and se.py. In both simulations the same features we used: cpu = MinorCPU, clock frequency = 2.8GHZ,  memory = DDR3_1600, memory size = 1GiBs, l1d_size = l1i_size =1 6KiBs,  l2_size = 256KiBs.
+
+When se.py was used the programme executed in 125476932 simTicks (0.125 ms), with a CPI of 3.920317 and a total miss rate of 7.3%.
+
+When our costume My_se.py was used the programme executed in 77558250 simTicks (0.078 ms), with a CPI of 2.414828 and a total miss rate of 3.75%.
+
+Inspecting the config.ini files.
+## Part Two
 
 [^1]:[Understanding gem5 statistics and output](https://www.gem5.org/documentation/learning_gem5/part1/gem5_stats/)
 [^2]:[Adding parameters to SimObjects and more events](https://www.gem5.org/documentation/learning_gem5/part2/parameters/)
